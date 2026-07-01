@@ -71,6 +71,4 @@ Preview the production build:
 npm run preview
 ```
 
-## Notes
 
-This is a learning project, so the design is intentionally simple and close to the original Tenzies project style. The code has been cleaned for readability and GitHub presentation.
